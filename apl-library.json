@@ -1,20 +1,20 @@
 {
-  "name": "parquet",
-  "package": "parquet",
-  "version": "1.0.0",
-  "title": "مكتبة parquet — مكتبة parquet للغة APL للغة APL",
-  "description": "مكتبة parquet للغة APL. كلمات عربية للغة APL تلف حزمة parquet.",
-  "entry": "parquet_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "parquet"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "parquet"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-parquet"
+ "name": "parquet",
+ "package": "parquet",
+ "version": "1.0.0",
+ "title": "مكتبة parquet للغة APL",
+ "description": "مكتبة parquet للغة APL. كلمات عربية للغة APL تلف حزمة parquet.",
+ "entry": "parquet_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "parquet"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "parquet"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-parquet"
 }
