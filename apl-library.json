@@ -3,7 +3,7 @@
  "package": "parquet",
  "version": "1.0.0",
  "title": "مكتبة parquet للغة APL",
- "description": "مكتبة parquet للغة APL. كلمات عربية للغة APL تلف حزمة parquet.",
+ "description": "قراءة ملفات Parquet وكتابتها بأسماء عربية: المخطط والصفحات والترميز.",
  "entry": "parquet_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
